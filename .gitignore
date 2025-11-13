@@ -1,0 +1,25 @@
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.bak
+*.resharper
+*.dotSettings
+
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Temporary files
+*.tmp
+*.log
+*.pdb
+*.pidb
+*.vshost.*
+
+# User-specific files
+_ReSharper.*/
